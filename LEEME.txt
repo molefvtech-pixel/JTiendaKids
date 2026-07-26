@@ -1,0 +1,45 @@
+JTienda Kids — versión restaurada y estable
+
+Esta versión recupera la última página que funcionaba correctamente y conserva:
+
+- estructura original;
+- buscador;
+- filtros;
+- catálogo completo;
+- ampliación de imágenes;
+- botones de WhatsApp;
+- menú móvil;
+- diseño responsive.
+
+Solo se agregaron mejoras visuales pequeñas y seguras.
+
+CÓMO INSTALAR
+
+1. En GitHub elimina o reemplaza:
+   - index.html
+   - style.css
+   - script.js
+
+2. Sube los tres archivos de esta carpeta con esos nombres exactos.
+
+3. NO cambies ni elimines la carpeta assets.
+
+4. Espera entre 1 y 3 minutos.
+
+5. Abre:
+   https://molefvtech-pixel.github.io/JTiendaKids/
+
+6. Presiona Ctrl + F5.
+
+IMPORTANTE
+
+En GitHub los nombres deben quedar exactamente así:
+
+index.html
+style.css
+script.js
+
+No deben quedar como:
+index(8).html
+style(9).css
+script(6).js

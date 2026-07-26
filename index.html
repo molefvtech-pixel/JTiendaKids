@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="JTienda Kids: productos sensoriales para niños, jóvenes y adultos neurodiversos. Fidget toys, elementos de calma, audífonos, mordedores y juegos didácticos.">
+  <meta name="theme-color" content="#f3edff">
+  <title>JTienda Kids | Productos sensoriales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="preload" as="image" href="assets/Logo JTienda Kids.jpeg">
+</head>
+<body>
+<a class="skip-link" href="#inicio">Saltar al contenido principal</a>
+<div class="top-strip">🌈 Productos sensoriales pensados para acompañar distintas formas de sentir</div>
+<header class="header">
+  <a class="brand" href="#inicio" aria-label="JTienda Kids, inicio">
+    <img src="assets/Logo JTienda Kids.jpeg" alt="Logo JTienda Kids" width="320" height="180" decoding="async" fetchpriority="high">
+  </a>
+  <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="#inicio">Inicio</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#como-comprar">Cómo comprar</a>
+    <a href="#faq">Preguntas</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="hero professional-hero">
+  <div class="hero-logo-wrap">
+    <img class="hero-logo" src="assets/Logo JTienda Kids.jpeg" alt="Logo de JTienda Kids" width="900" height="650" decoding="async" fetchpriority="high">
+    <span class="eyebrow">🌈 Diversión, regulación y aprendizaje</span>
+    <h1>Productos sensoriales para acompañar cada forma de sentir</h1>
+    <p>Opciones para niños, jóvenes y adultos neurodiversos: fidget toys, elementos de calma, mordedores, audífonos y juegos didácticos.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#catalogo">Ver catálogo</a>
+      <a class="btn secondary" href="https://wa.me/56989023511?text=Hola%20Janet,%20vi%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20y%20quisiera%20consultar%20por%20un%20producto." target="_blank" rel="noopener">Consultar por WhatsApp</a>
+    </div>
+    <p class="small-note">Precios, colores, modelos y disponibilidad sujetos a confirmación.</p>
+  </div>
+</section>
+
+<section id="beneficios" class="section benefits reveal">
+  <div class="section-heading">
+    <span>¿Por qué elegirlos?</span>
+    <h2>Herramientas que pueden apoyar el día a día</h2>
+  </div>
+  <div class="benefit-grid">
+    <article><span>🖐️</span><h3>Estimulación sensorial</h3><p>Propuestas para explorar texturas, movimiento, sonido y coordinación.</p></article>
+    <article><span>🧘</span><h3>Calma y autorregulación</h3><p>Elementos para canalizar energía, acompañar esperas y reducir tensión.</p></article>
+    <article><span>🧩</span><h3>Juego y aprendizaje</h3><p>Recursos entretenidos que favorecen atención, motricidad y curiosidad.</p></article>
+  </div>
+</section>
+
+<section id="catalogo" class="section catalog reveal">
+  <div class="section-heading">
+    <span>Catálogo visual</span>
+    <h2>Explora nuestros productos</h2>
+    <p>Busca por nombre o selecciona una categoría. Para confirmar stock, color o modelo, escríbenos por WhatsApp.</p>
+  </div>
+
+  <div class="catalog-tools">
+    <label class="search-box">
+      <span>🔎</span>
+      <input id="search-input" type="search" placeholder="Buscar: spinner, mordedor, audífonos..." aria-label="Buscar productos">
+    </label>
+    <div class="filters" role="group" aria-label="Filtrar catálogo">
+      <button class="filter active" data-filter="all">Todos</button>
+      <button class="filter" data-filter="fidget">Fidget</button>
+      <button class="filter" data-filter="calma">Calma</button>
+      <button class="filter" data-filter="audifonos">Audífonos</button>
+      <button class="filter" data-filter="mordedores">Mordedores</button>
+      <button class="filter" data-filter="juegos">Juegos</button>
+      <button class="filter" data-filter="otros">Otros</button>
+    </div>
+  </div>
+
+  <p id="results-count" class="results-count" aria-live="polite"></p>
+  <div id="no-results" class="no-results" hidden>
+    <span>🔎</span>
+    <h3>No encontramos productos</h3>
+    <p>Prueba con otra palabra o selecciona la categoría “Todos”.</p>
+  </div>
+  <div id="catalog-grid" class="catalog-grid">
+<article class="catalog-card" data-category="fidget" data-title="fidget toys">
+      <img loading="lazy" src="assets/catalogo-03.jpg" alt="Fidget toys">
+      <div class="card-body">
+        <span class="card-tag">Fidget</span>
+        <h3>Fidget toys</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Fidget%20toys%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="fidget" data-title="fidget toys y giroscopios">
+      <img loading="lazy" src="assets/catalogo-04.jpg" alt="Fidget toys y giroscopios">
+      <div class="card-body">
+        <span class="card-tag">Fidget</span>
+        <h3>Fidget toys y giroscopios</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Fidget%20toys%20y%20giroscopios%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="fidget" data-title="cubos y encajes">
+      <img loading="lazy" src="assets/catalogo-05.jpg" alt="Cubos y encajes">
+      <div class="card-body">
+        <span class="card-tag">Fidget</span>
+        <h3>Cubos y encajes</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Cubos%20y%20encajes%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="fidget" data-title="spinners y texturas">
+      <img loading="lazy" src="assets/catalogo-06.jpg" alt="Spinners y texturas">
+      <div class="card-body">
+        <span class="card-tag">Fidget</span>
+        <h3>Spinners y texturas</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Spinners%20y%20texturas%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="fidget" data-title="productos sensoriales">
+      <img loading="lazy" src="assets/catalogo-07.jpg" alt="Productos sensoriales">
+      <div class="card-body">
+        <span class="card-tag">Fidget</span>
+        <h3>Productos sensoriales</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Productos%20sensoriales%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="fidget" data-title="teclados y fichas">
+      <img loading="lazy" src="assets/catalogo-08.jpg" alt="Teclados y fichas">
+      <div class="card-body">
+        <span class="card-tag">Fidget</span>
+        <h3>Teclados y fichas</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Teclados%20y%20fichas%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="otros" data-title="pelotas y texturas">
+      <img loading="lazy" src="assets/catalogo-09.jpg" alt="Pelotas y texturas">
+      <div class="card-body">
+        <span class="card-tag">Otros</span>
+        <h3>Pelotas y texturas</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Pelotas%20y%20texturas%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="calma" data-title="relojes de calma y tiempo">
+      <img loading="lazy" src="assets/catalogo-10.jpg" alt="Relojes de calma y tiempo">
+      <div class="card-body">
+        <span class="card-tag">Calma</span>
+        <h3>Relojes de calma y tiempo</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Relojes%20de%20calma%20y%20tiempo%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="audifonos" data-title="audífonos y tapones de ruido">
+      <img loading="lazy" src="assets/catalogo-11.jpg" alt="Audífonos y tapones de ruido">
+      <div class="card-body">
+        <span class="card-tag">Audífonos</span>
+        <h3>Audífonos y tapones de ruido</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Aud%C3%ADfonos%20y%20tapones%20de%20ruido%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="otros" data-title="grabador de voz y timbre">
+      <img loading="lazy" src="assets/catalogo-12.jpg" alt="Grabador de voz y timbre">
+      <div class="card-body">
+        <span class="card-tag">Otros</span>
+        <h3>Grabador de voz y timbre</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Grabador%20de%20voz%20y%20timbre%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="otros" data-title="pulseras y resortes">
+      <img loading="lazy" src="assets/catalogo-13.jpg" alt="Pulseras y resortes">
+      <div class="card-body">
+        <span class="card-tag">Otros</span>
+        <h3>Pulseras y resortes</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Pulseras%20y%20resortes%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="calma" data-title="cojines y motricidad fina">
+      <img loading="lazy" src="assets/catalogo-14.jpg" alt="Cojines y motricidad fina">
+      <div class="card-body">
+        <span class="card-tag">Calma</span>
+        <h3>Cojines y motricidad fina</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Cojines%20y%20motricidad%20fina%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="mordedores" data-title="mordedores">
+      <img loading="lazy" src="assets/catalogo-15.jpg" alt="Mordedores">
+      <div class="card-body">
+        <span class="card-tag">Mordedores</span>
+        <h3>Mordedores</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Mordedores%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="mordedores" data-title="accesorios para lápices">
+      <img loading="lazy" src="assets/catalogo-16.jpg" alt="Accesorios para lápices">
+      <div class="card-body">
+        <span class="card-tag">Mordedores</span>
+        <h3>Accesorios para lápices</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Accesorios%20para%20l%C3%A1pices%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="otros" data-title="masas">
+      <img loading="lazy" src="assets/catalogo-17.jpg" alt="Masas">
+      <div class="card-body">
+        <span class="card-tag">Otros</span>
+        <h3>Masas</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Masas%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="juegos" data-title="juegos didácticos">
+      <img loading="lazy" src="assets/catalogo-18.jpg" alt="Juegos didácticos">
+      <div class="card-body">
+        <span class="card-tag">Juegos</span>
+        <h3>Juegos didácticos</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Juegos%20did%C3%A1cticos%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="juegos" data-title="emociones y encajes">
+      <img loading="lazy" src="assets/catalogo-19.jpg" alt="Emociones y encajes">
+      <div class="card-body">
+        <span class="card-tag">Juegos</span>
+        <h3>Emociones y encajes</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Emociones%20y%20encajes%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="juegos" data-title="palabras, tetris y juegos">
+      <img loading="lazy" src="assets/catalogo-20.jpg" alt="Palabras, Tetris y juegos">
+      <div class="card-body">
+        <span class="card-tag">Juegos</span>
+        <h3>Palabras, Tetris y juegos</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Palabras%2C%20Tetris%20y%20juegos%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="otros" data-title="pelotas sensoriales">
+      <img loading="lazy" src="assets/catalogo-21.jpg" alt="Pelotas sensoriales">
+      <div class="card-body">
+        <span class="card-tag">Otros</span>
+        <h3>Pelotas sensoriales</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Pelotas%20sensoriales%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="juegos" data-title="cubos magnéticos y rubik">
+      <img loading="lazy" src="assets/catalogo-22.jpg" alt="Cubos magnéticos y Rubik">
+      <div class="card-body">
+        <span class="card-tag">Juegos</span>
+        <h3>Cubos magnéticos y Rubik</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Cubos%20magn%C3%A9ticos%20y%20Rubik%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="juegos" data-title="cubos tetris">
+      <img loading="lazy" src="assets/catalogo-23.jpg" alt="Cubos Tetris">
+      <div class="card-body">
+        <span class="card-tag">Juegos</span>
+        <h3>Cubos Tetris</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Cubos%20Tetris%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="otros" data-title="juguetes con luz">
+      <img loading="lazy" src="assets/catalogo-24.jpg" alt="Juguetes con luz">
+      <div class="card-body">
+        <span class="card-tag">Otros</span>
+        <h3>Juguetes con luz</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Juguetes%20con%20luz%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="fidget" data-title="tubos flexibles y pop-it">
+      <img loading="lazy" src="assets/catalogo-25.jpg" alt="Tubos flexibles y pop-it">
+      <div class="card-body">
+        <span class="card-tag">Fidget</span>
+        <h3>Tubos flexibles y pop-it</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Tubos%20flexibles%20y%20pop-it%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="calma" data-title="squishy">
+      <img loading="lazy" src="assets/catalogo-26.jpg" alt="Squishy">
+      <div class="card-body">
+        <span class="card-tag">Calma</span>
+        <h3>Squishy</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Squishy%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="calma" data-title="gel y texturas">
+      <img loading="lazy" src="assets/catalogo-27.jpg" alt="Gel y texturas">
+      <div class="card-body">
+        <span class="card-tag">Calma</span>
+        <h3>Gel y texturas</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Gel%20y%20texturas%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+<article class="catalog-card" data-category="otros" data-title="animalitos con luz">
+      <img loading="lazy" src="assets/catalogo-28.jpg" alt="Animalitos con luz">
+      <div class="card-body">
+        <span class="card-tag">Otros</span>
+        <h3>Animalitos con luz</h3>
+        <p>Consulta stock, colores, modelos y precios disponibles.</p>
+        <a class="product-wa" href="https://wa.me/56989023511?text=Hola%20Janet%2C%20vi%20en%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20la%20categor%C3%ADa%20%22Animalitos%20con%20luz%22.%20%C2%BFMe%20puedes%20indicar%20disponibilidad%2C%20colores%20y%20precios%3F" target="_blank" rel="noopener">Consultar por WhatsApp</a>
+      </div>
+    </article>
+</div>
+</section>
+
+<section id="como-comprar" class="section how-buy reveal">
+  <div class="section-heading"><span>Compra fácil</span><h2>¿Cómo pedir?</h2></div>
+  <div class="steps">
+    <article><b>1</b><h3>Elige</h3><p>Busca el producto, anota su nombre o toma una captura.</p></article>
+    <article><b>2</b><h3>Consulta</h3><p>Pregunta por stock, color, modelo y precio actualizado.</p></article>
+    <article><b>3</b><h3>Coordina</h3><p>Confirma pago y modalidad de entrega directamente con Janet.</p></article>
+  </div>
+</section>
+
+<section id="contacto" class="contact reveal">
+  <div>
+    <span class="eyebrow">💬 Atención directa</span>
+    <h2>¿Encontraste algo que te gustó?</h2>
+    <p>Escríbenos indicando el nombre del producto. Estaremos atentos para recibir tu consulta.</p>
+    <p class="contact-data"><strong>Correo:</strong> <a href="mailto:JTiendaKids@hotmail.com">JTiendaKids@hotmail.com</a></p>
+  </div>
+  <div class="contact-actions">
+    <a class="btn whatsapp" href="https://wa.me/56989023511?text=Hola%20Janet,%20vi%20la%20p%C3%A1gina%20de%20JTienda%20Kids%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener">WhatsApp: +56 9 8902 3511</a>
+    <a class="btn email-btn" href="mailto:JTiendaKids@hotmail.com?subject=Consulta%20desde%20la%20p%C3%A1gina%20web">Enviar correo</a>
+  </div>
+</section>
+<section class="section faq reveal" id="faq">
+  <div class="section-heading"><span>Preguntas frecuentes</span><h2>Resolvemos tus dudas</h2></div>
+  <div class="faq-list">
+    <details><summary>¿Los precios están actualizados?</summary><p>Los precios, colores, modelos y disponibilidad deben confirmarse al momento de la consulta.</p></details>
+    <details><summary>¿Puedo elegir el color?</summary><p>Depende del stock disponible. Consulta por WhatsApp indicando el producto y color que buscas.</p></details>
+    <details><summary>¿Cómo se coordina la entrega?</summary><p>La modalidad de entrega o retiro se confirma directamente con JTienda Kids.</p></details>
+    <details><summary>¿Puedo pedir ayuda para escoger?</summary><p>Sí. Puedes explicar qué necesidad quieres apoyar y consultar qué alternativas hay disponibles.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© <span id="year"></span> JTienda Kids. Productos sujetos a disponibilidad.</p>
+  <p class="credit">Sitio web desarrollado por <a href="https://molefvtech-pixel.github.io/MOL-EFV-TECH/" target="_blank" rel="noopener">MOL EFV TECH</a> · “Legado que inspira. Precisión que da confianza.”</p>
+</footer>
+
+<a class="floating-wa" href="https://wa.me/56989023511?text=Hola%20Janet,%20vi%20la%20p%C3%A1gina%20de%20JTienda%20Kids." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">💬</a>
+<button id="to-top" class="to-top" aria-label="Volver arriba">↑</button>
+<script src="script.js?v=15"></script>
+</body>
+</html>
